@@ -1,7 +1,5 @@
 # bucket-antivirus-function
 
-[![CircleCI](https://circleci.com/gh/upsidetravel/bucket-antivirus-function.svg?style=svg)](https://circleci.com/gh/upsidetravel/bucket-antivirus-function)
-
 Scan new objects added to any s3 bucket using AWS Lambda. [more details in this post](https://engineering.upside.com/s3-antivirus-scanning-with-lambda-and-clamav-7d33f9c5092e)
 
 ## Features
@@ -369,8 +367,7 @@ the script uses the same environment variables you'd use in your lambda so you c
 
 ## Testing
 
-There are two types of tests in this repository. The first is pre-commit tests and the second are python tests. All of
-these tests are run by CircleCI.
+There are two types of tests in this repository: pre-commit tests and Python tests.
 
 ### pre-commit Tests
 
